@@ -23,19 +23,19 @@
 <table>
   <tr>
     <td width="25%" valign="top">
-      <strong>Machine Learning</strong><br />
+      <strong>🧠 Machine Learning</strong><br />
       Model-driven features, evaluation, data quality, drift monitoring, and forecasting.
     </td>
     <td width="25%" valign="top">
-      <strong>LLMs & RAG</strong><br />
+      <strong>📚 LLMs & RAG</strong><br />
       Semantic retrieval, embeddings, context-grounded generation, and knowledge-based AI applications.
     </td>
     <td width="25%" valign="top">
-      <strong>Agentic AI</strong><br />
+      <strong>🤖 Agentic AI</strong><br />
       Tool-using agents, multi-step task execution, and workflows that coordinate model actions.
     </td>
     <td width="25%" valign="top">
-      <strong>AI Automation</strong><br />
+      <strong>⚙️ AI Automation</strong><br />
       Connecting models, APIs, and everyday processes to reduce manual work and build repeatable workflows.
     </td>
   </tr>
